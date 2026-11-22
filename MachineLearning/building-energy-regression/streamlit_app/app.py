@@ -25,7 +25,8 @@ def load_model():
     return joblib.load(ARTIFACTS / "model.joblib")
 
 
-st.set_page_config(page_title="Building Energy Estimator", page_icon="🏠")
+report = json.loads((ARTIFACTS / "results.json").read_text())
+st.set_page_config(page_title=f"Building Energy Estimator | {report['model']}", page_icon="🏠")
 st.title("Building Energy Estimator")
 st.write("Enter a building design to estimate its heating and cooling loads.")
 
@@ -88,7 +89,6 @@ if submitted:
     cooling_column.metric("Estimated cooling load", f"{cooling:.2f}")
 
 with st.expander("Model performance"):
-    report = json.loads((ARTIFACTS / "results.json").read_text())
     heating_rmse = report["test_metrics"]["heating_load"]["RMSE"]
     cooling_rmse = report["test_metrics"]["cooling_load"]["RMSE"]
     st.write(
