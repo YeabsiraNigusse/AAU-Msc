@@ -1,0 +1,64 @@
+{
+  "prediction_matches_notebook": true,
+  "sample_prediction": {
+    "purchase_score": 0.8933657096495646,
+    "purchase_flag": true,
+    "threshold": 0.42287462960569533,
+    "model": "Random Forest",
+    "model_version": "shopper-v1-b3055ee3"
+  },
+  "requests": [
+    {
+      "path": "/health",
+      "status": 200,
+      "latency_ms": 0.39,
+      "outside_training_range": [],
+      "unseen_categories": [],
+      "purchase_flag": null
+    },
+    {
+      "path": "/predict",
+      "status": 200,
+      "latency_ms": 8.29,
+      "outside_training_range": [],
+      "unseen_categories": [],
+      "purchase_flag": true
+    },
+    {
+      "path": "/predict",
+      "status": 422,
+      "latency_ms": 0.29,
+      "outside_training_range": [],
+      "unseen_categories": [],
+      "purchase_flag": null
+    },
+    {
+      "path": "/predict",
+      "status": 422,
+      "latency_ms": 0.26,
+      "outside_training_range": [],
+      "unseen_categories": [],
+      "purchase_flag": null
+    },
+    {
+      "path": "/predict",
+      "status": 200,
+      "latency_ms": 7.41,
+      "outside_training_range": [
+        "ProductRelated"
+      ],
+      "unseen_categories": [
+        "Browser"
+      ],
+      "purchase_flag": true
+    },
+    {
+      "path": "/docs",
+      "status": 200,
+      "latency_ms": 0.11,
+      "outside_training_range": [],
+      "unseen_categories": [],
+      "purchase_flag": null
+    }
+  ]
+}
