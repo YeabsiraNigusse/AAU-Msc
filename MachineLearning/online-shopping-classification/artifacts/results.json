@@ -1,0 +1,153 @@
+{
+  "raw_rows": 12330,
+  "clean_rows": 12205,
+  "removed_duplicates": 125,
+  "missing_targets": 0,
+  "missing_inputs": 0,
+  "splits": {
+    "Train": {
+      "rows": 7323,
+      "purchase": 1145,
+      "prevalence": 0.15635668441895398
+    },
+    "Validation": {
+      "rows": 2441,
+      "purchase": 381,
+      "prevalence": 0.1560835723064318
+    },
+    "Test": {
+      "rows": 2441,
+      "purchase": 382,
+      "prevalence": 0.15649324047521507
+    }
+  },
+  "model": "Random Forest",
+  "parameters": {
+    "model__class_weight": "balanced",
+    "model__max_depth": null,
+    "model__min_samples_leaf": 2
+  },
+  "validation_comparison_at_0_5": {
+    "Class prior / Train": {
+      "Accuracy": 0.843643315581046,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "ROC-AUC": 0.5,
+      "AP": 0.15635668441895398
+    },
+    "Class prior / Validation": {
+      "Accuracy": 0.8439164276935682,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "ROC-AUC": 0.5,
+      "AP": 0.1560835723064318
+    },
+    "Logistic regression / Train": {
+      "Accuracy": 0.8440529837498293,
+      "Precision": 0.52,
+      "Recall": 0.03406113537117904,
+      "F1": 0.06393442622950819,
+      "ROC-AUC": 0.756773365414112,
+      "AP": 0.35090131651626544
+    },
+    "Logistic regression / Validation": {
+      "Accuracy": 0.842277755018435,
+      "Precision": 0.43333333333333335,
+      "Recall": 0.03412073490813648,
+      "F1": 0.06326034063260341,
+      "ROC-AUC": 0.7437632189180235,
+      "AP": 0.31727419346676256
+    },
+    "Random Forest / Train": {
+      "Accuracy": 1.0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0,
+      "ROC-AUC": 1.0,
+      "AP": 0.9999999999999999
+    },
+    "Random Forest / Validation": {
+      "Accuracy": 0.8463744367062679,
+      "Precision": 0.546875,
+      "Recall": 0.09186351706036745,
+      "F1": 0.15730337078651685,
+      "ROC-AUC": 0.7757663787172235,
+      "AP": 0.3820523791278297
+    },
+    "Logistic regression (tuned) / Train": {
+      "Accuracy": 0.8439164276935682,
+      "Precision": 0.53125,
+      "Recall": 0.014847161572052401,
+      "F1": 0.02888700084961767,
+      "ROC-AUC": 0.7535673137955359,
+      "AP": 0.3456736506383232
+    },
+    "Logistic regression (tuned) / Validation": {
+      "Accuracy": 0.8418680868496518,
+      "Precision": 0.3076923076923077,
+      "Recall": 0.010498687664041995,
+      "F1": 0.02030456852791878,
+      "ROC-AUC": 0.7457826873582548,
+      "AP": 0.32206651158585897
+    },
+    "Random Forest (tuned) / Train": {
+      "Accuracy": 0.9705038918476034,
+      "Precision": 0.8412931667891257,
+      "Recall": 1.0,
+      "F1": 0.9138068635275339,
+      "ROC-AUC": 0.999898640195312,
+      "AP": 0.9994712039482749
+    },
+    "Random Forest (tuned) / Validation": {
+      "Accuracy": 0.8013109381401066,
+      "Precision": 0.39344262295081966,
+      "Recall": 0.5039370078740157,
+      "F1": 0.44188722669735325,
+      "ROC-AUC": 0.7901447391891548,
+      "AP": 0.4034098633731793
+    }
+  },
+  "validation_threshold": 0.42287462960569533,
+  "validation_metrics_at_threshold": {
+    "Accuracy": 0.7570667759115117,
+    "Precision": 0.3527777777777778,
+    "Recall": 0.6666666666666666,
+    "F1": 0.46139872842870117,
+    "ROC-AUC": 0.7901447391891548,
+    "AP": 0.4034098633731793
+  },
+  "test": {
+    "Accuracy": 0.740270380991397,
+    "Precision": 0.328804347826087,
+    "Recall": 0.6335078534031413,
+    "F1": 0.4329159212880143,
+    "ROC-AUC": 0.7865150825516378,
+    "AP": 0.37175579370498774
+  },
+  "test_baseline": {
+    "Accuracy": 0.8435067595247849,
+    "Precision": 0.0,
+    "Recall": 0.0,
+    "F1": 0.0,
+    "ROC-AUC": 0.5,
+    "AP": 0.15649324047521507
+  },
+  "test_confusion_matrix": [
+    [
+      1565,
+      494
+    ],
+    [
+      140,
+      242
+    ]
+  ],
+  "success_criteria": {
+    "min_f1": 0.4,
+    "baseline_ap_multiple": 2
+  },
+  "success": true,
+  "model_version": "shopper-v1-b3055ee3"
+}
