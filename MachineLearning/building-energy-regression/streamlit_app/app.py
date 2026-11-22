@@ -1,5 +1,6 @@
-"""Estimate building loads with the fitted Ridge pipeline."""
+"""Estimate building loads with the model selected in the notebook."""
 
+import json
 import sys
 from pathlib import Path
 
@@ -9,7 +10,9 @@ import streamlit as st
 from pydantic import ValidationError
 
 APP_DIR = Path(__file__).resolve().parent
-project_dir = str(APP_DIR.parent)
+PROJECT_DIR = APP_DIR.parent
+ARTIFACTS = PROJECT_DIR / "artifacts"
+project_dir = str(PROJECT_DIR)
 if project_dir not in sys.path:
     sys.path.insert(0, project_dir)
 
@@ -19,10 +22,11 @@ from src.features import FEATURES
 
 @st.cache_resource
 def load_model():
-    return joblib.load(APP_DIR / "ridge_model.joblib")
+    return joblib.load(ARTIFACTS / "model.joblib")
 
 
-st.set_page_config(page_title="Building Energy Estimator", page_icon="🏠")
+report = json.loads((ARTIFACTS / "results.json").read_text())
+st.set_page_config(page_title=f"Building Energy Estimator | {report['model']}", page_icon="🏠")
 st.title("Building Energy Estimator")
 st.write("Enter a building design to estimate its heating and cooling loads.")
 
@@ -85,7 +89,11 @@ if submitted:
     cooling_column.metric("Estimated cooling load", f"{cooling:.2f}")
 
 with st.expander("Model performance"):
+    heating_rmse = report["test_metrics"]["heating_load"]["RMSE"]
+    cooling_rmse = report["test_metrics"]["cooling_load"]["RMSE"]
     st.write(
-        "Tuned Ridge Regression. On 128 test cases from two unseen building geometries, "
-        "RMSE was 1.61 for heating and 2.81 for cooling, in the dataset's load units."
+        f"{report['model']}. On {report['rows']['Test']} test cases from "
+        f"{len(report['test_geometries'])} unseen building geometries, "
+        f"RMSE was {heating_rmse:.2f} for heating and {cooling_rmse:.2f} for cooling, "
+        "in the dataset's load units."
     )
