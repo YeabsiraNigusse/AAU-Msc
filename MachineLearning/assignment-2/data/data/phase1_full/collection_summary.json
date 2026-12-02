@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-12-02T01:10:40.068704+00:00",
+  "video_publication_cutoff": "2024-12-02T00:57:19Z",
+  "channels": [
+    {
+      "source": "EBC",
+      "channel_name": "EBC",
+      "channel_id": "UCOhrz3uRCOHmK6ueUstw7_Q",
+      "channel_language": "Amharic",
+      "channel_url": "https://www.youtube.com/channel/UCOhrz3uRCOHmK6ueUstw7_Q"
+    },
+    {
+      "source": "EBC",
+      "channel_name": "Etv Afaan Oromoo",
+      "channel_id": "UCMxIr0WxT9B3P7aCM0NsbKQ",
+      "channel_language": "Afaan Oromoo",
+      "channel_url": "https://www.youtube.com/channel/UCMxIr0WxT9B3P7aCM0NsbKQ"
+    },
+    {
+      "source": "EBC",
+      "channel_name": "EBC ENGLISH",
+      "channel_id": "UCOaLruMWkUE155cPtYHPE5A",
+      "channel_language": "English",
+      "channel_url": "https://www.youtube.com/channel/UCOaLruMWkUE155cPtYHPE5A"
+    },
+    {
+      "source": "Fana",
+      "channel_name": "Fana Television",
+      "channel_id": "UCZtXd8pSeqURf5MT2fqE51g",
+      "channel_language": "Amharic",
+      "channel_url": "https://www.youtube.com/channel/UCZtXd8pSeqURf5MT2fqE51g"
+    },
+    {
+      "source": "Fana",
+      "channel_name": "Fana Afaan Oromoo",
+      "channel_id": "UCsy_Mc1C45kRUVopA-NK10A",
+      "channel_language": "Afaan Oromoo",
+      "channel_url": "https://www.youtube.com/channel/UCsy_Mc1C45kRUVopA-NK10A"
+    },
+    {
+      "source": "EBS",
+      "channel_name": "ebstv worldwide",
+      "channel_id": "UCVcc_sbg3AcXLV9vVufJrGg",
+      "channel_language": "Amharic",
+      "channel_url": "https://www.youtube.com/channel/UCVcc_sbg3AcXLV9vVufJrGg"
+    }
+  ],
+  "queries": {
+    "Amharic": {
+      "Economy": [
+        "የኑሮ ውድነት",
+        "የኢኮኖሚ ማሻሻያ"
+      ],
+      "Politics": [
+        "የመንግስት ፖሊሲ",
+        "የኢትዮጵያ ፖለቲካ"
+      ],
+      "Social issues": [
+        "ትምህርት",
+        "ሥራ አጥነት"
+      ]
+    },
+    "Afaan Oromoo": {
+      "Economy": [
+        "qaala'iinsa jireenyaa",
+        "dinagdee"
+      ],
+      "Politics": [
+        "siyaasa",
+        "mootummaa"
+      ],
+      "Social issues": [
+        "barnoota",
+        "hojii dhabuu"
+      ]
+    },
+    "English": {
+      "Economy": [
+        "Ethiopia inflation",
+        "Ethiopia economic reform"
+      ],
+      "Politics": [
+        "Ethiopia politics",
+        "Ethiopia government policy"
+      ],
+      "Social issues": [
+        "Ethiopia education",
+        "Ethiopia unemployment"
+      ]
+    }
+  },
+  "targets": {
+    "Amharic": 3000,
+    "Afaan Oromoo": 3000,
+    "English": 3000
+  },
+  "actual_detected_counts": {
+    "Amharic": 3261,
+    "Unknown": 2277,
+    "Other": 544,
+    "Afaan Oromoo": 1478,
+    "English": 1680
+  },
+  "shortfalls": {
+    "Amharic": 0,
+    "Afaan Oromoo": 1522,
+    "English": 1320
+  },
+  "raw_count": 9240,
+  "organizations": [
+    "EBC",
+    "EBS",
+    "Fana"
+  ],
+  "collection_start": "2026-12-02T00:57:36.086546+00:00",
+  "collection_end": "2026-12-02T01:04:56.425334+00:00",
+  "video_count": 137,
+  "min_reported_comments": 10,
+  "max_per_video": 500,
+  "max_raw": 25000,
+  "confidence_threshold": 0.6,
+  "language_model": "facebook/fasttext-language-identification",
+  "method": "Official YouTube Data API; channel-restricted keyword search; chronological top-level comments; adaptive selection; unique comment IDs",
+  "limitations": [
+    "Topic labels approximate",
+    "Language predictions imperfect",
+    "Not random or population representative",
+    "Reported comment counts may include replies",
+    "No text deduplication or spam removal yet"
+  ]
+}
