@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T01:10:40.068704+00:00",
-  "video_publication_cutoff": "2024-12-02T00:57:19Z",
+  "generated_at": "2026-12-03T13:30:29.382221+00:00",
+  "video_publication_cutoff": "2024-12-03T13:26:11Z",
   "channels": [
     {
       "source": "EBC",
@@ -95,26 +95,26 @@
     "English": 3000
   },
   "actual_detected_counts": {
-    "Amharic": 3261,
-    "Unknown": 2277,
-    "Other": 544,
-    "Afaan Oromoo": 1478,
-    "English": 1680
+    "Amharic": 3348,
+    "Unknown": 2357,
+    "Other": 561,
+    "Afaan Oromoo": 1486,
+    "English": 1762
   },
   "shortfalls": {
     "Amharic": 0,
-    "Afaan Oromoo": 1522,
-    "English": 1320
+    "Afaan Oromoo": 1514,
+    "English": 1238
   },
-  "raw_count": 9240,
+  "raw_count": 9514,
   "organizations": [
     "EBC",
     "EBS",
     "Fana"
   ],
-  "collection_start": "2026-12-02T00:57:36.086546+00:00",
-  "collection_end": "2026-12-02T01:04:56.425334+00:00",
-  "video_count": 137,
+  "collection_start": "2026-12-03T13:26:41.102693+00:00",
+  "collection_end": "2026-12-03T13:27:46.882798+00:00",
+  "video_count": 138,
   "min_reported_comments": 10,
   "max_per_video": 500,
   "max_raw": 25000,
