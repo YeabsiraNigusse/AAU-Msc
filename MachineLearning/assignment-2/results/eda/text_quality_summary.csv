@@ -1,0 +1,14 @@
+,comments,percent_of_raw,interpretation
+Emoji,3600,38.961038961038966,May express or change tone. Preserve its signal during preprocessing.
+Punctuation or symbols only,990,10.714285714285714,Includes some emoji-only reactions. Review by type.
+Possible Latin transliteration in uncertain text,893,9.664502164502164,A weak audit signal that can include names or other languages.
+Three or more adjacent punctuation marks,582,6.298701298701298,May express intensity. Compare retaining and normalizing runs.
+Repeated letter or digit (three or more),390,4.220779220779221,May signal emphasis. Preserve meaningful spelling contrasts.
+Latin and Ethiopic letters,380,4.112554112554113,"May indicate mixed text, names, or quoted content. Use as an audit flag."
+Adjacent repeated word,256,2.7705627705627704,May express emphasis or copied text. Inspect examples.
+URL,23,0.24891774891774893,May be a reference or promotion. Inspect or mask link strings.
+Hashtag,13,0.1406926406926407,May give topic or stance. Test keeping its text.
+Numerical text (allows punctuation),9,0.09740259740259741,"May report a price, score, or date. Inspect context."
+User mention,5,0.05411255411255411,Shows who was addressed. Mask usernames for analysis.
+HTML tag or entity,1,0.010822510822510822,May be an encoding or markup artifact. Decode entities before tokenizing.
+Possible promotion,0,0.0,At least two URLs or one URL with an English promotional phrase. Review manually.

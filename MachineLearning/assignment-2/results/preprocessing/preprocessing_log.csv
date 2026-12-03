@@ -1,0 +1,15 @@
+stage,rows_before,rows_after,excluded_rows,routed_to_language_review,rows_affected
+Missing or blank comment text,9240,9234,6,0,6
+Duplicate comment ID,9234,9234,0,0,0
+Repeated text after light normalization,9234,8472,762,0,762
+Recheck uncertain language labels,8472,8472,0,0,1585
+Link-only comment,8472,8466,6,0,6
+Repeated advertisement with a link,8466,8466,0,0,0
+Normalize contextual text,8466,8466,0,0,1886
+Empty after markup and control cleanup,8466,8466,0,0,0
+Repeated contextual text after normalization,8466,8465,1,0,1
+Apply language-specific stop words,8465,8465,0,0,1521
+Stem selected English words,8465,8465,0,0,1368
+Route uncertain and other-language records,8465,6350,0,2115,2115
+Missing comment identifier,6350,6350,0,0,0
+No usable lexical tokens,6350,6350,0,0,0

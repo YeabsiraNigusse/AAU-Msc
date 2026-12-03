@@ -1,0 +1,18 @@
+,Before preprocessing,After preprocessing,Difference
+Total comments,9240.0,6350.0,-2890.0
+Unique nonblank comment IDs,9240.0,6350.0,-2890.0
+Unique nonblank comment texts,8494.0,6350.0,-2144.0
+Missing or blank comments,6.0,0.0,-6.0
+Duplicate comment IDs beyond first,0.0,0.0,0.0
+Duplicate nonblank original texts beyond first,740.0,0.0,-740.0
+Amharic comments,3261.0,3245.0,-16.0
+Afaan Oromoo comments,1478.0,1456.0,-22.0
+English comments,1680.0,1649.0,-31.0
+Other comments,544.0,0.0,-544.0
+Unknown comments,2277.0,0.0,-2277.0
+Potential spam flags,23.0,0.0,-23.0
+Average comment length (characters),81.56,100.46,18.89999999999999
+Vocabulary size,40060.0,33366.0,-6694.0
+Media organizations,3.0,3.0,0.0
+Channels,6.0,6.0,0.0
+Videos,137.0,137.0,0.0

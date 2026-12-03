@@ -1,0 +1,61 @@
+dimension,group,measure,rows,flagged,percent
+all rows,All,duplicate ID (all group members),9240,0,0.0
+all rows,All,exact text (all group members),9240,933,10.097402597402597
+all rows,All,exact text on multiple videos,9240,722,7.813852813852814
+all rows,All,normalized text (all group members),9240,960,10.38961038961039
+all rows,All,additional rows flagged by normalization,9240,27,0.2922077922077922
+language,Afaan Oromoo,duplicate ID (all group members),1478,0,0.0
+language,Afaan Oromoo,exact text (all group members),1478,36,2.435723951285521
+language,Afaan Oromoo,exact text on multiple videos,1478,6,0.4059539918809202
+language,Afaan Oromoo,normalized text (all group members),1478,36,2.435723951285521
+language,Afaan Oromoo,additional rows flagged by normalization,1478,0,0.0
+language,Amharic,duplicate ID (all group members),3261,0,0.0
+language,Amharic,exact text (all group members),3261,80,2.453235203925176
+language,Amharic,exact text on multiple videos,3261,12,0.36798528058877644
+language,Amharic,normalized text (all group members),3261,83,2.5452315240723706
+language,Amharic,additional rows flagged by normalization,3261,3,0.09199632014719411
+language,English,duplicate ID (all group members),1680,0,0.0
+language,English,exact text (all group members),1680,51,3.0357142857142856
+language,English,exact text on multiple videos,1680,10,0.5952380952380952
+language,English,normalized text (all group members),1680,55,3.2738095238095237
+language,English,additional rows flagged by normalization,1680,4,0.23809523809523808
+language,Other,duplicate ID (all group members),544,0,0.0
+language,Other,exact text (all group members),544,44,8.088235294117647
+language,Other,exact text on multiple videos,544,11,2.0220588235294117
+language,Other,normalized text (all group members),544,50,9.191176470588236
+language,Other,additional rows flagged by normalization,544,6,1.1029411764705883
+language,Unknown,duplicate ID (all group members),2277,0,0.0
+language,Unknown,exact text (all group members),2277,722,31.708388230127362
+language,Unknown,exact text on multiple videos,2277,683,29.995608256477823
+language,Unknown,normalized text (all group members),2277,736,32.323232323232325
+language,Unknown,additional rows flagged by normalization,2277,14,0.6148440931049627
+topic,Economy,duplicate ID (all group members),1532,0,0.0
+topic,Economy,exact text (all group members),1532,127,8.28981723237598
+topic,Economy,exact text on multiple videos,1532,94,6.135770234986945
+topic,Economy,normalized text (all group members),1532,130,8.485639686684074
+topic,Economy,additional rows flagged by normalization,1532,3,0.195822454308094
+topic,Politics,duplicate ID (all group members),5044,0,0.0
+topic,Politics,exact text (all group members),5044,353,6.998413957176844
+topic,Politics,exact text on multiple videos,5044,237,4.698651863600317
+topic,Politics,normalized text (all group members),5044,366,7.25614591593973
+topic,Politics,additional rows flagged by normalization,5044,13,0.25773195876288657
+topic,Social issues,duplicate ID (all group members),2664,0,0.0
+topic,Social issues,exact text (all group members),2664,453,17.004504504504503
+topic,Social issues,exact text on multiple videos,2664,391,14.677177177177176
+topic,Social issues,normalized text (all group members),2664,464,17.41741741741742
+topic,Social issues,additional rows flagged by normalization,2664,11,0.41291291291291293
+source,EBC,duplicate ID (all group members),5134,0,0.0
+source,EBC,exact text (all group members),5134,568,11.063498246980911
+source,EBC,exact text on multiple videos,5134,463,9.01830931047916
+source,EBC,normalized text (all group members),5134,576,11.219322165952473
+source,EBC,additional rows flagged by normalization,5134,8,0.15582391897156214
+source,EBS,duplicate ID (all group members),1296,0,0.0
+source,EBS,exact text (all group members),1296,173,13.348765432098766
+source,EBS,exact text on multiple videos,1296,129,9.953703703703704
+source,EBS,normalized text (all group members),1296,180,13.88888888888889
+source,EBS,additional rows flagged by normalization,1296,7,0.5401234567901234
+source,Fana,duplicate ID (all group members),2810,0,0.0
+source,Fana,exact text (all group members),2810,192,6.832740213523132
+source,Fana,exact text on multiple videos,2810,130,4.6263345195729535
+source,Fana,normalized text (all group members),2810,204,7.259786476868327
+source,Fana,additional rows flagged by normalization,2810,12,0.42704626334519574
