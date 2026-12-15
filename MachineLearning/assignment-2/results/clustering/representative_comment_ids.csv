@@ -1,0 +1,91 @@
+experiment,cluster,rank,comment_id,feature_row,language,topic,distance
+tfidf_kmeans,0,1,UgzgZAIwLiUz7b4qk_14AaABAg,4334,Amharic,Social issues,0.930203914642334
+tfidf_kmeans,0,2,UgzxYgEwVhSCGXKT2dZ4AaABAg,4554,Amharic,Economy,0.9326247572898865
+tfidf_kmeans,0,3,Ugwr1c9rypmPwb2jI9d4AaABAg,5748,Amharic,Politics,0.9381412267684937
+tfidf_kmeans,0,4,Ugz4xhF28hw7IFQyPu54AaABAg,5515,Amharic,Politics,0.9384220838546753
+tfidf_kmeans,0,5,UgzCSUXp_ouKmjkKZE54AaABAg,5279,Amharic,Economy,0.9388850927352905
+tfidf_kmeans,1,1,UgwlOjOB66uZn5VO0d54AaABAg,4261,English,Social issues,0.1884976178407669
+tfidf_kmeans,1,2,UgzYpekokkQgiePE1aJ4AaABAg,2557,Amharic,Politics,0.18963448703289032
+tfidf_kmeans,1,3,UgytJNX1UFun2htxU8d4AaABAg,2782,Afaan Oromoo,Social issues,0.19072997570037842
+tfidf_kmeans,1,4,UgwpIIlb6Hjx63ifUH54AaABAg,1932,Amharic,Social issues,0.19073398411273956
+tfidf_kmeans,1,5,UgwY10Pf1M04HICUbgV4AaABAg,4266,Afaan Oromoo,Social issues,0.1912265419960022
+tfidf_kmeans,2,1,UgzigVxXTOSf8Lx3Hn14AaABAg,4273,Amharic,Social issues,0.32591739296913147
+tfidf_kmeans,2,2,UgxnY9JQE_KIxpzLxx94AaABAg,2129,Afaan Oromoo,Politics,0.3259441554546356
+tfidf_kmeans,2,3,UgxfPKkOH876j18y9qd4AaABAg,2784,English,Social issues,0.32594430446624756
+tfidf_kmeans,2,4,Ugw1im9dftNj6U5cKJN4AaABAg,3643,English,Politics,0.32651033997535706
+tfidf_kmeans,2,5,UgwX3xutmidqnhvWcqp4AaABAg,2054,Afaan Oromoo,Politics,0.3265235424041748
+tfidf_kmedoids,0,1,UgwY10Pf1M04HICUbgV4AaABAg,4266,Afaan Oromoo,Social issues,0.0
+tfidf_kmedoids,0,2,UgzDPCuklxv6uHVEkjZ4AaABAg,110,Amharic,Economy,0.0053427680395543575
+tfidf_kmedoids,0,3,UgwineYHiIlCqIoIE5d4AaABAg,1918,Amharic,Social issues,0.009556090459227562
+tfidf_kmedoids,0,4,UgydkI9nrGL9GFYZ7QV4AaABAg,2570,Amharic,Politics,0.02037891559302807
+tfidf_kmedoids,0,5,Ugw9AzY9H5ORPwDj6mR4AaABAg,3217,English,Social issues,0.02249087020754814
+tfidf_kmedoids,1,1,UgzKEDoBK23Mhbd64vF4AaABAg,4985,English,Social issues,0.0
+tfidf_kmedoids,1,2,UgwaatSrkTvb65Hz9gR4AaABAg,4984,Amharic,Social issues,0.30069592595100403
+tfidf_kmedoids,1,3,UgzV6H3C0eXDdQV5-rh4AaABAg,548,Afaan Oromoo,Politics,0.3014708161354065
+tfidf_kmedoids,1,4,Ugwte14fYmoI_WRcilB4AaABAg,3112,Afaan Oromoo,Politics,0.3016781210899353
+tfidf_kmedoids,1,5,Ugw1im9dftNj6U5cKJN4AaABAg,3643,English,Politics,0.30168962478637695
+tfidf_kmedoids,2,1,UgzgZAIwLiUz7b4qk_14AaABAg,4334,Amharic,Social issues,0.0
+tfidf_kmedoids,2,2,UgwZpArfMcGUGhQf03Z4AaABAg,4333,Amharic,Social issues,0.7348191738128662
+tfidf_kmedoids,2,3,UgzCnuZdZSUAPk8r60l4AaABAg,4089,Amharic,Economy,0.8024796843528748
+tfidf_kmedoids,2,4,UgzxYgEwVhSCGXKT2dZ4AaABAg,4554,Amharic,Economy,0.807962954044342
+tfidf_kmedoids,2,5,UgwW8zRn6khBmMGJvB94AaABAg,5161,Amharic,Economy,0.8173721432685852
+tfidf_hierarchical,0,1,UgzgZAIwLiUz7b4qk_14AaABAg,4334,Amharic,Social issues,0.9304983615875244
+tfidf_hierarchical,0,2,UgzxYgEwVhSCGXKT2dZ4AaABAg,4554,Amharic,Economy,0.9328859448432922
+tfidf_hierarchical,0,3,Ugwr1c9rypmPwb2jI9d4AaABAg,5748,Amharic,Politics,0.9384397864341736
+tfidf_hierarchical,0,4,Ugz4xhF28hw7IFQyPu54AaABAg,5515,Amharic,Politics,0.9387904405593872
+tfidf_hierarchical,0,5,UgzCSUXp_ouKmjkKZE54AaABAg,5279,Amharic,Economy,0.9391831755638123
+tfidf_hierarchical,1,1,UgylLJEgriQx8TZYVdJ4AaABAg,2785,Afaan Oromoo,Social issues,0.4534134268760681
+tfidf_hierarchical,1,2,UgwSUFNn7trTFxdMK0d4AaABAg,1757,Amharic,Politics,0.4653184711933136
+tfidf_hierarchical,1,3,UgzigVxXTOSf8Lx3Hn14AaABAg,4273,Amharic,Social issues,0.46799910068511963
+tfidf_hierarchical,1,4,Ugw1im9dftNj6U5cKJN4AaABAg,3643,English,Politics,0.4733440577983856
+tfidf_hierarchical,1,5,UgwX3xutmidqnhvWcqp4AaABAg,2054,Afaan Oromoo,Politics,0.4733463525772095
+tfidf_hierarchical,2,1,UgzYpekokkQgiePE1aJ4AaABAg,2557,Amharic,Politics,0.15661606192588806
+tfidf_hierarchical,2,2,UgwY10Pf1M04HICUbgV4AaABAg,4266,Afaan Oromoo,Social issues,0.15680520236492157
+tfidf_hierarchical,2,3,UgwlOjOB66uZn5VO0d54AaABAg,4261,English,Social issues,0.15715725719928741
+tfidf_hierarchical,2,4,UgzDPCuklxv6uHVEkjZ4AaABAg,110,Amharic,Economy,0.15799015760421753
+tfidf_hierarchical,2,5,UgyP_X5fBccB3jXL7hZ4AaABAg,1465,Amharic,Politics,0.15868042409420013
+embeddings_kmeans,0,1,UgwdbNAlDDi_Ad3juyt4AaABAg,6274,English,Politics,0.729640781879425
+embeddings_kmeans,0,2,Ugy9rNJZj-hYv4O8AH94AaABAg,3511,English,Politics,0.7392399907112122
+embeddings_kmeans,0,3,Ugz-hoW8IORIKNI90cx4AaABAg,3583,English,Politics,0.7397242784500122
+embeddings_kmeans,0,4,UgwktOA5jWhOhLZdZSx4AaABAg,2434,English,Politics,0.7485272884368896
+embeddings_kmeans,0,5,Ugzbe3V15nSX_neYl5p4AaABAg,5486,English,Politics,0.7494174838066101
+embeddings_kmeans,1,1,UgzVAEn3-AIzfPMj0TN4AaABAg,1893,Afaan Oromoo,Social issues,0.7282101511955261
+embeddings_kmeans,1,2,Ugwnl3thEXvFhG8DHXd4AaABAg,1839,Afaan Oromoo,Social issues,0.7283992171287537
+embeddings_kmeans,1,3,Ugz2Q2lDp-q70AbJ1LF4AaABAg,471,Afaan Oromoo,Politics,0.7327024340629578
+embeddings_kmeans,1,4,Ugyojf00qVhem9m-yO14AaABAg,629,Afaan Oromoo,Politics,0.7375999689102173
+embeddings_kmeans,1,5,UgztJsdYSvljkrXrYaF4AaABAg,670,Afaan Oromoo,Politics,0.7380829453468323
+embeddings_kmeans,2,1,Ugya3HIP7TRRNTTZW8N4AaABAg,5250,Amharic,Social issues,0.7698944211006165
+embeddings_kmeans,2,2,UgxwFjB1dh95l2eyQwZ4AaABAg,6142,Amharic,Politics,0.7707569599151611
+embeddings_kmeans,2,3,UgyFUPB688Ts4j_LuyZ4AaABAg,5711,Amharic,Politics,0.7714412808418274
+embeddings_kmeans,2,4,UgxpP3CHOVN4Ug0EgsR4AaABAg,1959,Amharic,Social issues,0.7715775966644287
+embeddings_kmeans,2,5,UgyU82JgWjWheFNsbb14AaABAg,4974,Amharic,Social issues,0.7719319462776184
+embeddings_kmedoids,0,1,Ugy9rNJZj-hYv4O8AH94AaABAg,3511,English,Politics,0.0
+embeddings_kmedoids,0,2,Ugzbe3V15nSX_neYl5p4AaABAg,5486,English,Politics,0.5665385127067566
+embeddings_kmedoids,0,3,Ugz-hoW8IORIKNI90cx4AaABAg,3583,English,Politics,0.6089924573898315
+embeddings_kmedoids,0,4,UgxwdYUKdvwXo0MN03x4AaABAg,3790,English,Politics,0.6280030608177185
+embeddings_kmedoids,0,5,UgxmUnSYsw2srLrDL7V4AaABAg,3816,English,Politics,0.6730880737304688
+embeddings_kmedoids,1,1,UgzVAEn3-AIzfPMj0TN4AaABAg,1893,Afaan Oromoo,Social issues,0.0
+embeddings_kmedoids,1,2,UgwlL-qR2fY-3HRuMp14AaABAg,2799,Afaan Oromoo,Social issues,0.4243839979171753
+embeddings_kmedoids,1,3,UgzjmdEL-9GggcgM2uR4AaABAg,1021,Afaan Oromoo,Social issues,0.47546839714050293
+embeddings_kmedoids,1,4,UgzmYJk3D3vB9kxfaKl4AaABAg,1861,Afaan Oromoo,Social issues,0.5040649175643921
+embeddings_kmedoids,1,5,UgxriL-QzTSvoStqPbl4AaABAg,2755,Afaan Oromoo,Social issues,0.5393820405006409
+embeddings_kmedoids,2,1,UgwFDJ9zRPBZ89E5sLF4AaABAg,1366,Amharic,Politics,0.0
+embeddings_kmedoids,2,2,UgwqOCwvGHOi3xxwMZl4AaABAg,6252,Amharic,Politics,0.5699896216392517
+embeddings_kmedoids,2,3,UgwL32n4Y4Th3mzhJp54AaABAg,1344,Amharic,Politics,0.6432015895843506
+embeddings_kmedoids,2,4,UgzDyku17YPLc6lYhql4AaABAg,5812,Amharic,Politics,0.6630568504333496
+embeddings_kmedoids,2,5,UgyAGxYKfbUG9_Bts6F4AaABAg,5754,Amharic,Politics,0.6677662134170532
+embeddings_hierarchical,0,1,UgwdbNAlDDi_Ad3juyt4AaABAg,6274,English,Politics,0.7462862730026245
+embeddings_hierarchical,0,2,Ugz-hoW8IORIKNI90cx4AaABAg,3583,English,Politics,0.7572745084762573
+embeddings_hierarchical,0,3,Ugy9rNJZj-hYv4O8AH94AaABAg,3511,English,Politics,0.7581080794334412
+embeddings_hierarchical,0,4,UgxgRhPP4tMpJ42JAKd4AaABAg,5201,Amharic,Economy,0.7583180069923401
+embeddings_hierarchical,0,5,UgyqweqraRqPyZrbhVx4AaABAg,3575,English,Politics,0.7617266774177551
+embeddings_hierarchical,1,1,UgyFUPB688Ts4j_LuyZ4AaABAg,5711,Amharic,Politics,0.7593085169792175
+embeddings_hierarchical,1,2,UgyU82JgWjWheFNsbb14AaABAg,4974,Amharic,Social issues,0.7598544955253601
+embeddings_hierarchical,1,3,Ugya3HIP7TRRNTTZW8N4AaABAg,5250,Amharic,Social issues,0.7604902386665344
+embeddings_hierarchical,1,4,UgxpP3CHOVN4Ug0EgsR4AaABAg,1959,Amharic,Social issues,0.7615789771080017
+embeddings_hierarchical,1,5,UgyTw7Z8ONftzDx8AKN4AaABAg,6082,Amharic,Politics,0.7644679546356201
+embeddings_hierarchical,2,1,Ugz2Q2lDp-q70AbJ1LF4AaABAg,471,Afaan Oromoo,Politics,0.7251628041267395
+embeddings_hierarchical,2,2,UgzVAEn3-AIzfPMj0TN4AaABAg,1893,Afaan Oromoo,Social issues,0.7276880741119385
+embeddings_hierarchical,2,3,Ugwnl3thEXvFhG8DHXd4AaABAg,1839,Afaan Oromoo,Social issues,0.7292883396148682
+embeddings_hierarchical,2,4,Ugyojf00qVhem9m-yO14AaABAg,629,Afaan Oromoo,Politics,0.7317739129066467
+embeddings_hierarchical,2,5,Ugxtpaj82JR4YdaQjQd4AaABAg,623,Afaan Oromoo,Politics,0.7333129644393921

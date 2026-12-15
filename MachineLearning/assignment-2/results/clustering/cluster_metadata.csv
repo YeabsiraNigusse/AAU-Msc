@@ -1,0 +1,269 @@
+experiment,cluster,field,value,count,percent
+tfidf_kmeans,0,language,Amharic,2984,52.14959804264243
+tfidf_kmeans,0,language,English,1601,27.97972736805313
+tfidf_kmeans,0,language,Afaan Oromoo,1137,19.87067458930444
+tfidf_kmeans,0,topic,Politics,3391,59.262495630898286
+tfidf_kmeans,0,topic,Social issues,1387,24.23977630199231
+tfidf_kmeans,0,topic,Economy,944,16.497728067109403
+tfidf_kmeans,0,channel_name,EBC,2185,38.185948968892
+tfidf_kmeans,0,channel_name,Fana Television,1205,21.05907025515554
+tfidf_kmeans,0,channel_name,Fana Afaan Oromoo,646,11.28975882558546
+tfidf_kmeans,0,channel_name,EBC ENGLISH,574,10.031457532331352
+tfidf_kmeans,0,channel_name,ebstv worldwide,573,10.013981125480601
+tfidf_kmeans,0,channel_name,Etv Afaan Oromoo,539,9.419783292555051
+tfidf_kmeans,0,source,EBC,3298,57.6371897937784
+tfidf_kmeans,0,source,Fana,1851,32.348829080741
+tfidf_kmeans,0,source,EBS,573,10.013981125480601
+tfidf_kmeans,1,language,Amharic,147,44.27710843373494
+tfidf_kmeans,1,language,Afaan Oromoo,141,42.46987951807229
+tfidf_kmeans,1,language,English,44,13.25301204819277
+tfidf_kmeans,1,topic,Social issues,187,56.325301204819276
+tfidf_kmeans,1,topic,Politics,98,29.518072289156628
+tfidf_kmeans,1,topic,Economy,47,14.156626506024097
+tfidf_kmeans,1,channel_name,Etv Afaan Oromoo,128,38.55421686746988
+tfidf_kmeans,1,channel_name,ebstv worldwide,71,21.3855421686747
+tfidf_kmeans,1,channel_name,Fana Television,53,15.963855421686747
+tfidf_kmeans,1,channel_name,EBC,51,15.36144578313253
+tfidf_kmeans,1,channel_name,EBC ENGLISH,16,4.819277108433735
+tfidf_kmeans,1,channel_name,Fana Afaan Oromoo,13,3.9156626506024095
+tfidf_kmeans,1,source,EBC,195,58.734939759036145
+tfidf_kmeans,1,source,EBS,71,21.3855421686747
+tfidf_kmeans,1,source,Fana,66,19.879518072289155
+tfidf_kmeans,2,language,Afaan Oromoo,186,42.17687074829932
+tfidf_kmeans,2,language,Amharic,171,38.775510204081634
+tfidf_kmeans,2,language,English,84,19.047619047619047
+tfidf_kmeans,2,topic,Politics,251,56.91609977324263
+tfidf_kmeans,2,topic,Social issues,140,31.746031746031747
+tfidf_kmeans,2,topic,Economy,50,11.337868480725623
+tfidf_kmeans,2,channel_name,EBC,125,28.34467120181406
+tfidf_kmeans,2,channel_name,Etv Afaan Oromoo,103,23.356009070294785
+tfidf_kmeans,2,channel_name,Fana Afaan Oromoo,88,19.954648526077097
+tfidf_kmeans,2,channel_name,ebstv worldwide,59,13.378684807256235
+tfidf_kmeans,2,channel_name,Fana Television,52,11.791383219954648
+tfidf_kmeans,2,channel_name,EBC ENGLISH,14,3.1746031746031744
+tfidf_kmeans,2,source,EBC,242,54.87528344671202
+tfidf_kmeans,2,source,Fana,140,31.746031746031747
+tfidf_kmeans,2,source,EBS,59,13.378684807256235
+tfidf_kmedoids,0,language,Afaan Oromoo,437,39.8359161349134
+tfidf_kmedoids,0,language,Amharic,343,31.267092069279855
+tfidf_kmedoids,0,language,English,317,28.896991795806745
+tfidf_kmedoids,0,topic,Politics,548,49.95442114858706
+tfidf_kmedoids,0,topic,Social issues,405,36.91886964448496
+tfidf_kmedoids,0,topic,Economy,144,13.126709206927986
+tfidf_kmedoids,0,channel_name,Etv Afaan Oromoo,264,24.06563354603464
+tfidf_kmedoids,0,channel_name,EBC,259,23.609845031905195
+tfidf_kmedoids,0,channel_name,Fana Afaan Oromoo,176,16.043755697356428
+tfidf_kmedoids,0,channel_name,Fana Television,146,13.309024612579764
+tfidf_kmedoids,0,channel_name,ebstv worldwide,140,12.76207839562443
+tfidf_kmedoids,0,channel_name,EBC ENGLISH,112,10.209662716499544
+tfidf_kmedoids,0,source,EBC,635,57.88514129443938
+tfidf_kmedoids,0,source,Fana,322,29.35278030993619
+tfidf_kmedoids,0,source,EBS,140,12.76207839562443
+tfidf_kmedoids,1,language,English,1028,52.10339584389255
+tfidf_kmedoids,1,language,Afaan Oromoo,521,26.406487582361887
+tfidf_kmedoids,1,language,Amharic,424,21.490116573745563
+tfidf_kmedoids,1,topic,Politics,1205,61.07450582868728
+tfidf_kmedoids,1,topic,Social issues,510,25.848960973137356
+tfidf_kmedoids,1,topic,Economy,258,13.076533198175367
+tfidf_kmedoids,1,channel_name,EBC,593,30.055752660922455
+tfidf_kmedoids,1,channel_name,EBC ENGLISH,356,18.04358844399392
+tfidf_kmedoids,1,channel_name,Fana Television,286,14.49569183983781
+tfidf_kmedoids,1,channel_name,Fana Afaan Oromoo,284,14.394323365433351
+tfidf_kmedoids,1,channel_name,Etv Afaan Oromoo,275,13.93816523061328
+tfidf_kmedoids,1,channel_name,ebstv worldwide,179,9.07247845919919
+tfidf_kmedoids,1,source,EBC,1224,62.03750633552965
+tfidf_kmedoids,1,source,Fana,570,28.890015205271162
+tfidf_kmedoids,1,source,EBS,179,9.07247845919919
+tfidf_kmedoids,2,language,Amharic,2535,74.01459854014598
+tfidf_kmedoids,2,language,Afaan Oromoo,506,14.773722627737227
+tfidf_kmedoids,2,language,English,384,11.211678832116789
+tfidf_kmedoids,2,topic,Politics,1987,58.01459854014598
+tfidf_kmedoids,2,topic,Social issues,799,23.32846715328467
+tfidf_kmedoids,2,topic,Economy,639,18.656934306569344
+tfidf_kmedoids,2,channel_name,EBC,1509,44.058394160583944
+tfidf_kmedoids,2,channel_name,Fana Television,878,25.635036496350367
+tfidf_kmedoids,2,channel_name,ebstv worldwide,384,11.211678832116789
+tfidf_kmedoids,2,channel_name,Fana Afaan Oromoo,287,8.379562043795621
+tfidf_kmedoids,2,channel_name,Etv Afaan Oromoo,231,6.744525547445256
+tfidf_kmedoids,2,channel_name,EBC ENGLISH,136,3.9708029197080292
+tfidf_kmedoids,2,source,EBC,1876,54.77372262773723
+tfidf_kmedoids,2,source,Fana,1165,34.01459854014598
+tfidf_kmedoids,2,source,EBS,384,11.211678832116789
+tfidf_hierarchical,0,language,Amharic,2989,51.874349184311
+tfidf_hierarchical,0,language,English,1616,28.04581742450538
+tfidf_hierarchical,0,language,Afaan Oromoo,1157,20.079833391183616
+tfidf_hierarchical,0,topic,Politics,3433,59.58000694203402
+tfidf_hierarchical,0,topic,Social issues,1385,24.036792780284625
+tfidf_hierarchical,0,topic,Economy,944,16.38320027768136
+tfidf_hierarchical,0,channel_name,EBC,2177,37.78202013189865
+tfidf_hierarchical,0,channel_name,Fana Television,1221,21.190558833738287
+tfidf_hierarchical,0,channel_name,Fana Afaan Oromoo,660,11.454356126345019
+tfidf_hierarchical,0,channel_name,EBC ENGLISH,585,10.152724748351266
+tfidf_hierarchical,0,channel_name,ebstv worldwide,572,9.92710864283235
+tfidf_hierarchical,0,channel_name,Etv Afaan Oromoo,547,9.493231516834433
+tfidf_hierarchical,0,source,EBC,3309,57.42797639708434
+tfidf_hierarchical,0,source,Fana,1881,32.644914960083305
+tfidf_hierarchical,0,source,EBS,572,9.92710864283235
+tfidf_hierarchical,1,language,Amharic,185,41.47982062780269
+tfidf_hierarchical,1,language,Afaan Oromoo,183,41.03139013452915
+tfidf_hierarchical,1,language,English,78,17.48878923766816
+tfidf_hierarchical,1,topic,Politics,226,50.672645739910315
+tfidf_hierarchical,1,topic,Social issues,165,36.99551569506726
+tfidf_hierarchical,1,topic,Economy,55,12.331838565022421
+tfidf_hierarchical,1,channel_name,EBC,137,30.717488789237667
+tfidf_hierarchical,1,channel_name,Etv Afaan Oromoo,111,24.887892376681613
+tfidf_hierarchical,1,channel_name,Fana Afaan Oromoo,75,16.816143497757846
+tfidf_hierarchical,1,channel_name,ebstv worldwide,67,15.022421524663677
+tfidf_hierarchical,1,channel_name,Fana Television,47,10.538116591928251
+tfidf_hierarchical,1,channel_name,EBC ENGLISH,9,2.0179372197309418
+tfidf_hierarchical,1,source,EBC,257,57.62331838565022
+tfidf_hierarchical,1,source,Fana,122,27.3542600896861
+tfidf_hierarchical,1,source,EBS,67,15.022421524663677
+tfidf_hierarchical,2,language,Amharic,128,44.599303135888505
+tfidf_hierarchical,2,language,Afaan Oromoo,124,43.20557491289198
+tfidf_hierarchical,2,language,English,35,12.195121951219512
+tfidf_hierarchical,2,topic,Social issues,164,57.142857142857146
+tfidf_hierarchical,2,topic,Politics,81,28.222996515679444
+tfidf_hierarchical,2,topic,Economy,42,14.634146341463415
+tfidf_hierarchical,2,channel_name,Etv Afaan Oromoo,112,39.02439024390244
+tfidf_hierarchical,2,channel_name,ebstv worldwide,64,22.299651567944252
+tfidf_hierarchical,2,channel_name,EBC,47,16.37630662020906
+tfidf_hierarchical,2,channel_name,Fana Television,42,14.634146341463415
+tfidf_hierarchical,2,channel_name,Fana Afaan Oromoo,12,4.181184668989547
+tfidf_hierarchical,2,channel_name,EBC ENGLISH,10,3.484320557491289
+tfidf_hierarchical,2,source,EBC,169,58.88501742160279
+tfidf_hierarchical,2,source,EBS,64,22.299651567944252
+tfidf_hierarchical,2,source,Fana,54,18.81533101045296
+embeddings_kmeans,0,language,English,1695,63.01115241635688
+embeddings_kmeans,0,language,Amharic,960,35.687732342007436
+embeddings_kmeans,0,language,Afaan Oromoo,35,1.3011152416356877
+embeddings_kmeans,0,topic,Politics,1609,59.814126394052046
+embeddings_kmeans,0,topic,Social issues,617,22.936802973977695
+embeddings_kmeans,0,topic,Economy,464,17.24907063197026
+embeddings_kmeans,0,channel_name,EBC,1177,43.7546468401487
+embeddings_kmeans,0,channel_name,Fana Television,576,21.412639405204462
+embeddings_kmeans,0,channel_name,EBC ENGLISH,574,21.33828996282528
+embeddings_kmeans,0,channel_name,ebstv worldwide,247,9.182156133828997
+embeddings_kmeans,0,channel_name,Etv Afaan Oromoo,63,2.342007434944238
+embeddings_kmeans,0,channel_name,Fana Afaan Oromoo,53,1.970260223048327
+embeddings_kmeans,0,source,EBC,1814,67.43494423791822
+embeddings_kmeans,0,source,Fana,629,23.382899628252787
+embeddings_kmeans,0,source,EBS,247,9.182156133828997
+embeddings_kmeans,1,language,Afaan Oromoo,1425,99.58071278825996
+embeddings_kmeans,1,language,English,6,0.4192872117400419
+embeddings_kmeans,1,topic,Politics,881,61.565338923829486
+embeddings_kmeans,1,topic,Social issues,534,37.316561844863735
+embeddings_kmeans,1,topic,Economy,16,1.1180992313067786
+embeddings_kmeans,1,channel_name,Etv Afaan Oromoo,705,49.266247379454924
+embeddings_kmeans,1,channel_name,Fana Afaan Oromoo,680,47.51921733053808
+embeddings_kmeans,1,channel_name,EBC,24,1.6771488469601676
+embeddings_kmeans,1,channel_name,Fana Television,8,0.5590496156533893
+embeddings_kmeans,1,channel_name,EBC ENGLISH,7,0.4891684136967156
+embeddings_kmeans,1,channel_name,ebstv worldwide,7,0.4891684136967156
+embeddings_kmeans,1,source,EBC,736,51.432564640111806
+embeddings_kmeans,1,source,Fana,688,48.07826694619148
+embeddings_kmeans,1,source,EBS,7,0.4891684136967156
+embeddings_kmeans,2,language,Amharic,2342,98.65206402695873
+embeddings_kmeans,2,language,English,28,1.1794439764111204
+embeddings_kmeans,2,language,Afaan Oromoo,4,0.16849199663016007
+embeddings_kmeans,2,topic,Politics,1250,52.65374894692502
+embeddings_kmeans,2,topic,Social issues,563,23.715248525695028
+embeddings_kmeans,2,topic,Economy,561,23.631002527379948
+embeddings_kmeans,2,channel_name,EBC,1160,48.86267902274642
+embeddings_kmeans,2,channel_name,Fana Television,726,30.581297388374054
+embeddings_kmeans,2,channel_name,ebstv worldwide,449,18.91322662173547
+embeddings_kmeans,2,channel_name,EBC ENGLISH,23,0.9688289806234204
+embeddings_kmeans,2,channel_name,Fana Afaan Oromoo,14,0.5897219882055602
+embeddings_kmeans,2,channel_name,Etv Afaan Oromoo,2,0.08424599831508003
+embeddings_kmeans,2,source,EBC,1185,49.91575400168492
+embeddings_kmeans,2,source,Fana,740,31.17101937657961
+embeddings_kmeans,2,source,EBS,449,18.91322662173547
+embeddings_kmedoids,0,language,English,1410,71.79226069246435
+embeddings_kmedoids,0,language,Amharic,528,26.883910386965375
+embeddings_kmedoids,0,language,Afaan Oromoo,26,1.3238289205702647
+embeddings_kmedoids,0,topic,Politics,1159,59.0122199592668
+embeddings_kmedoids,0,topic,Social issues,477,24.287169042769857
+embeddings_kmedoids,0,topic,Economy,328,16.70061099796334
+embeddings_kmedoids,0,channel_name,EBC,882,44.908350305498985
+embeddings_kmedoids,0,channel_name,EBC ENGLISH,484,24.643584521384927
+embeddings_kmedoids,0,channel_name,Fana Television,329,16.751527494908352
+embeddings_kmedoids,0,channel_name,ebstv worldwide,191,9.725050916496945
+embeddings_kmedoids,0,channel_name,Etv Afaan Oromoo,49,2.494908350305499
+embeddings_kmedoids,0,channel_name,Fana Afaan Oromoo,29,1.4765784114052953
+embeddings_kmedoids,0,source,EBC,1415,72.04684317718942
+embeddings_kmedoids,0,source,Fana,358,18.228105906313644
+embeddings_kmedoids,0,source,EBS,191,9.725050916496945
+embeddings_kmedoids,1,language,Afaan Oromoo,1436,94.28759028233749
+embeddings_kmedoids,1,language,English,70,4.596191726854892
+embeddings_kmedoids,1,language,Amharic,17,1.1162179908076166
+embeddings_kmedoids,1,topic,Politics,920,60.40709126723572
+embeddings_kmedoids,1,topic,Social issues,563,36.96651346027577
+embeddings_kmedoids,1,topic,Economy,40,2.6263952724885096
+embeddings_kmedoids,1,channel_name,Etv Afaan Oromoo,715,46.94681549573211
+embeddings_kmedoids,1,channel_name,Fana Afaan Oromoo,686,45.04267892317794
+embeddings_kmedoids,1,channel_name,EBC,55,3.6112934996717008
+embeddings_kmedoids,1,channel_name,ebstv worldwide,28,1.8384766907419567
+embeddings_kmedoids,1,channel_name,Fana Television,20,1.3131976362442548
+embeddings_kmedoids,1,channel_name,EBC ENGLISH,19,1.247537754432042
+embeddings_kmedoids,1,source,EBC,789,51.80564674983585
+embeddings_kmedoids,1,source,Fana,706,46.35587655942219
+embeddings_kmedoids,1,source,EBS,28,1.8384766907419567
+embeddings_kmedoids,2,language,Amharic,2757,91.65558510638297
+embeddings_kmedoids,2,language,English,249,8.277925531914894
+embeddings_kmedoids,2,language,Afaan Oromoo,2,0.06648936170212766
+embeddings_kmedoids,2,topic,Politics,1661,55.21941489361702
+embeddings_kmedoids,2,topic,Social issues,674,22.40691489361702
+embeddings_kmedoids,2,topic,Economy,673,22.37367021276596
+embeddings_kmedoids,2,channel_name,EBC,1424,47.340425531914896
+embeddings_kmedoids,2,channel_name,Fana Television,961,31.94813829787234
+embeddings_kmedoids,2,channel_name,ebstv worldwide,484,16.090425531914892
+embeddings_kmedoids,2,channel_name,EBC ENGLISH,101,3.3577127659574466
+embeddings_kmedoids,2,channel_name,Fana Afaan Oromoo,32,1.0638297872340425
+embeddings_kmedoids,2,channel_name,Etv Afaan Oromoo,6,0.19946808510638298
+embeddings_kmedoids,2,source,EBC,1531,50.89760638297872
+embeddings_kmedoids,2,source,Fana,993,33.01196808510638
+embeddings_kmedoids,2,source,EBS,484,16.090425531914892
+embeddings_hierarchical,0,language,English,1638,58.1263307310149
+embeddings_hierarchical,0,language,Amharic,1139,40.41873669268985
+embeddings_hierarchical,0,language,Afaan Oromoo,41,1.4549325762952448
+embeddings_hierarchical,0,topic,Politics,1619,57.45209368346345
+embeddings_hierarchical,0,topic,Social issues,710,25.195173882185948
+embeddings_hierarchical,0,topic,Economy,489,17.352732434350603
+embeddings_hierarchical,0,channel_name,EBC,1229,43.6124911284599
+embeddings_hierarchical,0,channel_name,Fana Television,632,22.427253371185238
+embeddings_hierarchical,0,channel_name,EBC ENGLISH,572,20.298083747338538
+embeddings_hierarchical,0,channel_name,ebstv worldwide,299,10.610361958836053
+embeddings_hierarchical,0,channel_name,Etv Afaan Oromoo,47,1.6678495386799148
+embeddings_hierarchical,0,channel_name,Fana Afaan Oromoo,39,1.383960255500355
+embeddings_hierarchical,0,source,EBC,1848,65.57842441447835
+embeddings_hierarchical,0,source,Fana,671,23.811213626685593
+embeddings_hierarchical,0,source,EBS,299,10.610361958836053
+embeddings_hierarchical,1,language,Amharic,2163,97.78481012658227
+embeddings_hierarchical,1,language,English,45,2.034358047016275
+embeddings_hierarchical,1,language,Afaan Oromoo,4,0.18083182640144665
+embeddings_hierarchical,1,topic,Politics,1205,54.47558770343581
+embeddings_hierarchical,1,topic,Economy,538,24.321880650994576
+embeddings_hierarchical,1,topic,Social issues,469,21.20253164556962
+embeddings_hierarchical,1,channel_name,EBC,1111,50.22603978300181
+embeddings_hierarchical,1,channel_name,Fana Television,668,30.198915009041592
+embeddings_hierarchical,1,channel_name,ebstv worldwide,398,17.99276672694394
+embeddings_hierarchical,1,channel_name,EBC ENGLISH,25,1.1301989150090417
+embeddings_hierarchical,1,channel_name,Fana Afaan Oromoo,7,0.31645569620253167
+embeddings_hierarchical,1,channel_name,Etv Afaan Oromoo,3,0.13562386980108498
+embeddings_hierarchical,1,source,EBC,1139,51.491862567811935
+embeddings_hierarchical,1,source,Fana,675,30.515370705244123
+embeddings_hierarchical,1,source,EBS,398,17.99276672694394
+embeddings_hierarchical,2,language,Afaan Oromoo,1419,96.86006825938567
+embeddings_hierarchical,2,language,English,46,3.1399317406143346
+embeddings_hierarchical,2,topic,Politics,916,62.525597269624576
+embeddings_hierarchical,2,topic,Social issues,535,36.51877133105802
+embeddings_hierarchical,2,topic,Economy,14,0.9556313993174061
+embeddings_hierarchical,2,channel_name,Etv Afaan Oromoo,720,49.14675767918089
+embeddings_hierarchical,2,channel_name,Fana Afaan Oromoo,701,47.84982935153584
+embeddings_hierarchical,2,channel_name,EBC,21,1.4334470989761092
+embeddings_hierarchical,2,channel_name,Fana Television,10,0.6825938566552902
+embeddings_hierarchical,2,channel_name,EBC ENGLISH,7,0.4778156996587031
+embeddings_hierarchical,2,channel_name,ebstv worldwide,6,0.40955631399317405
+embeddings_hierarchical,2,source,EBC,748,51.0580204778157
+embeddings_hierarchical,2,source,Fana,711,48.532423208191126
+embeddings_hierarchical,2,source,EBS,6,0.40955631399317405
