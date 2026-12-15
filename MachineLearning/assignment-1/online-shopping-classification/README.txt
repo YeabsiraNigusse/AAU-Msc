@@ -59,6 +59,96 @@ prediction flags. See the monitoring section of the notebook for how to
 join predictions to delayed purchase outcomes, track performance, and
 use feedback. No personal identifiers are required by the demo API.
 
+How to read the classification results
+======================================
+
+A purchase is the positive class. About 16% of sessions ended in a purchase.
+We used validation average precision (AP) to choose the model and validation
+F1 to choose the score at which to flag a session as a likely purchase.
+
+Model comparison on 2,441 validation sessions at a threshold of 0.50
+
+Model                         Accuracy Precision  Recall     F1 ROC-AUC     AP
+Class prior                      84.4%      0.0%    0.0%  0.000   0.500  0.156
+Logistic regression              84.2%     43.3%    3.4%  0.063   0.744  0.317
+Random Forest                    84.6%     54.7%    9.2%  0.157   0.776  0.382
+Logistic regression (tuned)      84.2%     30.8%    1.0%  0.020   0.746  0.322
+Random Forest (tuned)            80.1%     39.3%   50.4%  0.442   0.790  0.403
+
+The class-prior baseline uses DummyClassifier(strategy="prior"). It assigns
+every session the training purchase rate, about 0.156. At 0.50 it flags
+nothing, so it gets 84.4% accuracy while missing all 381 purchases.
+
+Logistic regression combines weighted features into a linear score and
+applies the sigmoid function. Before tuning, 43.3% of its flags were correct,
+but it found only 3.4% of purchases. Tuning improved AP slightly while
+reducing recall at 0.50. A better ranking can still produce fewer flags.
+
+Random Forest averages predictions from decision trees that can learn
+interactions, such as how browsing time and exit rate work together.
+The original forest found 9.2% of purchases. Tuning raised recall to 50.4%
+at the cost of more false alarms. The tuned forest had the highest validation
+AP (0.403), though its much higher training AP (0.999) suggests overfitting.
+
+Choosing the threshold
+
+Lowering the tuned forest's cutoff from 0.50 to 0.423 raised validation
+recall from 50.4% to 66.7% and reduced precision from 39.3% to 35.3%.
+This cutoff maximized validation F1, raising it from 0.442 to 0.461.
+Changing the cutoff leaves the score ranking, ROC-AUC and AP unchanged.
+
+Final results on 2,441 held-out test sessions
+
+We refit the selected forest on training and validation data and kept the
+chosen cutoff. Only the selected model and baseline were tested.
+
+Model                         Accuracy Precision  Recall     F1 ROC-AUC     AP
+Class prior                      84.4%      0.0%    0.0%  0.000   0.500  0.156
+Random Forest                    74.0%     32.9%   63.4%  0.433   0.787  0.372
+
+The forest's confusion matrix shows what each decision meant.
+
+                          Flagged purchase    No flag
+Actual purchase              242 (TP)         140 (FN)
+Actual non-purchase          494 (FP)       1,565 (TN)
+
+TP and TN are correct positive and negative predictions. FP counts false
+alarms and FN counts missed purchases.
+
+What each metric measures
+
+Accuracy = (TP + TN) / all sessions
+    The forest classified 1,807 of 2,441 sessions correctly (74.0%).
+    The baseline scored higher because non-purchases were so common.
+
+Precision = TP / (TP + FP)
+    Of 736 flagged sessions, 242 ended in a purchase (32.9%). Precision
+    matters when each false alarm costs money. With no flags, baseline
+    precision is undefined and the evaluation reports zero.
+
+Recall = TP / (TP + FN)
+    Of 382 actual purchases, the forest found 242 (63.4%). Recall matters
+    when missing buyers is costly. Precision and recall count the same
+    correct flags but divide by different totals.
+
+F1 = 2 * precision * recall / (precision + recall)
+    This harmonic mean rewards a balance between precision and recall.
+    The forest's F1 of 0.433 reflects its lower precision despite finding
+    most purchases. The baseline found no purchases and scored zero.
+
+ROC-AUC = area under the receiver operating characteristic curve
+    This curve plots recall against the false positive rate, FP / (FP + TN),
+    across cutoffs. The forest ranked a random purchase above a random
+    non-purchase about 78.7% of the time, counting ties as half credit.
+    The baseline ties every pair and scores 0.500.
+
+Average precision (AP) = sum of precision times each increase in recall
+    As the cutoff falls, AP rewards finding buyers while precision is high.
+    It focuses on the rare purchase class, which is why we used it to select
+    the model. Test AP was 0.372, about 2.4 times the baseline of 0.156.
+
+All figures come from artifacts/results.json and are rounded for display.
+
 Evaluation scope
 
 The holdout contains completed sessions from the source site. It does not
