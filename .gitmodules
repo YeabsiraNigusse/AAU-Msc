@@ -1,0 +1,6 @@
+[submodule "Robotics/Robotics/aau-msc-robotics-labs"]
+	path = Robotics/Robotics/aau-msc-robotics-labs
+	url = git@github.com:berito/aau-msc-robotics-labs.git
+[submodule "aau-msc-robotics-labs"]
+	path = aau-msc-robotics-labs
+	url = git@github.com:berito/aau-msc-robotics-labs.git
